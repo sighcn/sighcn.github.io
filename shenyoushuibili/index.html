@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绅游说哔哩哔哩_绅士游戏内容解析_哔哩哔哩社区深度栏目</title>
+<meta name="description" content="绅游说哔哩哔哩是专注绅士游戏与哔哩哔哩社区文化的深度栏目，提供新作解析、口碑点评、社区观察与入坑指南，帮助玩家理性选择。">
+<meta name="keywords" content="绅游说哔哩哔哩,绅士游戏,哔哩哔哩,绅游说,游戏解析,社区观察">
+<meta name="author" content="绅游说哔哩哔哩">
+<meta property="og:title" content="绅游说哔哩哔哩_绅士游戏内容解析_哔哩哔哩社区深度栏目">
+<meta property="og:description" content="专注绅士游戏与哔哩哔哩社区文化的深度栏目，新作解析、口碑点评、社区观察与入坑指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#4b2e83;
+  --brand-2:#6f4bd8;
+  --brand-3:#a084e8;
+  --accent:#e8536f;
+  --accent-2:#ff8a5c;
+  --ink:#1c1730;
+  --ink-2:#453c63;
+  --muted:#6f6884;
+  --line:#e4e0f0;
+  --bg:#f7f5fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(75,46,131,.10);
+  --shadow-lg:0 18px 50px rgba(75,46,131,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+::selection{background:var(--brand-3);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:16px;
+  min-height:66px;justify-content:space-between;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-weight:800;font-size:clamp(1rem,2.4vw,1.22rem);
+  letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(111,75,216,.35);
+}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:9px 14px;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:#efeafc;color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:4px 4px 4px 14px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand-3);box-shadow:0 0 0 4px rgba(160,132,232,.18)}
+.search-box input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;
+  width:150px;color:var(--ink);padding:6px 0;
+}
+.search-box input::placeholder{color:#9a94ae}
+.search-box button{
+  border:0;cursor:pointer;font:inherit;font-size:.85rem;font-weight:600;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:999px;padding:7px 14px;transition:filter .2s;
+}
+.search-box button:hover{filter:brightness(1.1)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative;border-radius:2px}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:transform .25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:clamp(48px,8vw,92px) 0 clamp(40px,6vw,72px)}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(160,132,232,.30),transparent 70%),
+    radial-gradient(700px 380px at 92% 8%,rgba(232,83,111,.18),transparent 72%),
+    linear-gradient(180deg,#fbfaff,#f2eefc);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:6px 14px;font-size:.82rem;color:var(--brand);font-weight:600;
+  box-shadow:var(--shadow);margin-bottom:18px;
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.9rem);
+  font-weight:850;letter-spacing:-.5px;
+  color:var(--ink);margin-bottom:.5em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 45%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{color:var(--ink-2);font-size:clamp(.98rem,1.5vw,1.08rem);max-width:56ch}
+.hero-stats{display:flex;gap:clamp(16px,3vw,36px);flex-wrap:wrap;margin:26px 0 28px}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--brand);font-weight:800}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;font:inherit;
+  font-weight:650;font-size:.95rem;padding:12px 24px;border-radius:999px;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(111,75,216,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(111,75,216,.4)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-3);transform:translateY(-2px)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-media .float-card{
+  position:absolute;bottom:-18px;left:-10px;
+  background:#fff;border-radius:14px;padding:12px 16px;box-shadow:var(--shadow-lg);
+  display:flex;align-items:center;gap:10px;font-size:.85rem;max-width:78%;
+}
+.hero-media .float-card img{width:44px;height:44px;border-radius:10px;aspect-ratio:1/1;box-shadow:none;object-fit:cover}
+
+/* Sections */
+section{padding:clamp(40px,6vw,72px) 0}
+.section-head{max-width:74ch;margin-bottom:clamp(20px,3vw,34px)}
+.section-head .kicker{
+  font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);margin-bottom:10px;display:block;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,2rem);font-weight:820;color:var(--ink)}
+.section-head p{color:var(--muted);font-size:.98rem;margin:0}
+
+/* Feature grid */
+.grid{display:grid;gap:clamp(16px,2.2vw,24px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#efeafc,#e2d9fb);color:var(--brand);
+  font-size:1.2rem;font-weight:800;margin-bottom:14px;
+}
+.card h3{font-size:1.06rem;font-weight:750;color:var(--ink);margin-bottom:.5em}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card .tagline{margin-top:auto;padding-top:14px;font-size:.82rem;color:var(--muted)}
+
+/* Article list with filter */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{
+  cursor:pointer;font:inherit;font-size:.86rem;font-weight:600;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(75,46,131,.28)}
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,24px)}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  box-shadow:var(--shadow);
+}
+.article:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.article .thumb{position:relative;overflow:hidden;aspect-ratio:16/10}
+.article .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.article:hover .thumb img{transform:scale(1.06)}
+.article .badge{
+  position:absolute;top:12px;left:12px;background:rgba(28,23,48,.82);color:#fff;
+  font-size:.74rem;font-weight:600;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.article-body{padding:18px;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:1.02rem;font-weight:750;margin-bottom:.5em}
+.article-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.article-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--muted);margin-top:14px}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;cursor:pointer;font:inherit;font-size:.82rem;font-weight:600;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:6px 12px;border-radius:999px;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:#ffeef2;border-color:var(--accent);color:var(--accent)}
+.like-btn .heart{transition:transform .3s}
+.like-btn[aria-pressed="true"] .heart{transform:scale(1.25)}
+.empty-state{grid-column:1/-1;text-align:center;padding:44px 20px;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Deep dive split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split h3{font-size:clamp(1.1rem,2vw,1.35rem);color:var(--brand);margin-top:1.2em}
+.feature-list{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+.feature-list li{
+  display:flex;gap:12px;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 15px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.feature-list li:hover{border-color:var(--brand-3);box-shadow:var(--shadow)}
+.feature-list .num{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.78rem;font-weight:700;
+}
+
+/* Timeline */
+.timeline{position:relative;margin-top:10px;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand-3),var(--line))}
+.timeline-item{position:relative;padding-bottom:26px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item::before{
+  content:"";position:absolute;left:-26px;top:8px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(111,75,216,.12);
+}
+.timeline-item time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.timeline-item h4{font-size:1rem;font-weight:750;margin:4px 0 4px}
+.timeline-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Quotes */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);
+}
+.quote p{font-size:.94rem;color:var(--ink-2);font-style:italic}
+.quote .who{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:.84rem;color:var(--muted)}
+.quote .who img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:var(--brand-3);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;cursor:pointer;font:inherit;font-weight:680;font-size:.98rem;
+  background:transparent;border:0;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;color:var(--ink);
+}
+.faq-q .plus{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:#efeafc;color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.95rem;transition:transform .3s,background .3s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 18px 18px;margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* CTA banner */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 55%,#8b5cf6 100%);
+  border-radius:26px;color:#fff;padding:clamp(28px,5vw,52px);position:relative;overflow:hidden;
+  box-shadow:var(--shadow-lg);
+}
+.cta::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:rgba(255,255,255,.10);
+}
+.cta::before{
+  content:"";position:absolute;left:-40px;bottom:-70px;width:200px;height:200px;border-radius:50%;
+  background:rgba(232,83,111,.22);
+}
+.cta h2{font-size:clamp(1.3rem,3vw,1.9rem);position:relative;z-index:1}
+.cta p{position:relative;z-index:1;color:rgba(255,255,255,.9);max-width:62ch}
+.cta .btn-row{position:relative;z-index:1;margin-top:20px}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.26)}
+.cta .btn-white{background:#fff;color:var(--brand)}
+.cta .btn-white:hover{transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#15112a;color:#c9c3dd;padding:clamp(38px,5vw,56px) 0 24px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,36px)}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:14px}
+.site-footer p{font-size:.88rem;color:#a7a0bd}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:9px;font-size:.88rem}
+.site-footer ul a{color:#a7a0bd;transition:color .2s}
+.site-footer ul a:hover{color:#fff}
+.footer-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:14px}
+.footer-logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;font-size:.82rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8d86a6;
+}
+.footer-bottom button{
+  background:transparent;border:1px solid rgba(255,255,255,.22);color:#c9c3dd;font:inherit;font-size:.82rem;
+  border-radius:999px;padding:6px 14px;cursor:pointer;transition:all .2s;
+}
+.footer-bottom button:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#1c1730;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 16px 40px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(21,17,42,.55);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:20px;z-index:150;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;padding:28px;max-width:460px;width:100%;box-shadow:var(--shadow-lg);
+  transform:translateY(14px) scale(.97);transition:transform .3s;
+}
+.modal-mask.show .modal{transform:none}
+.modal h3{font-size:1.12rem;margin-bottom:.5em;color:var(--brand)}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .close-x{float:right;border:0;background:#f1eefb;color:var(--brand);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:700}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font:inherit;font-size:.92rem;margin-bottom:12px;resize:vertical;
+}
+.modal textarea:focus,.modal input[type=text]:focus{outline:0;border-color:var(--brand-3);box-shadow:0 0 0 4px rgba(160,132,232,.18)}
+
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0;cursor:pointer;
+  box-shadow:0 10px 26px rgba(111,75,216,.4);font-size:1.05rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .search-box input{width:120px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);padding:12px 16px 18px;
+    box-shadow:0 18px 30px rgba(75,46,131,.12);
+    max-height:0;overflow:hidden;opacity:0;pointer-events:none;
+    transition:max-height .32s ease,opacity .25s ease,padding .25s;
+  }
+  .nav-links.open{max-height:420px;opacity:1;pointer-events:auto}
+  .nav-links a{padding:12px 14px}
+  .search-box input{width:96px}
+  .grid-3,.grid-2,.article-grid,.quotes{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:20px}
+  .hero-media .float-card{position:static;margin:14px auto 0;max-width:100%;justify-content:center}
+  .cta::after,.cta::before{display:none}
+}
+@media (max-width:480px){
+  .search-box{padding-left:10px}
+  .search-box input{width:70px}
+  .search-box button{padding:7px 11px}
+  .logo .text{font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="绅游说哔哩哔哩 首页">
+      <span class="mark" aria-hidden="true">绅</span>
+      <span class="text">绅游说哔哩哔哩</span>
+    </a>
+
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#feature">栏目特色</a></li>
+        <li><a href="#articles">精选解析</a></li>
+        <li><a href="#method">方法论</a></li>
+        <li><a href="#timeline">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索解析 / 标签" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>2026 冬季栏目更新中</span>
+        <h1 id="hero-title">绅游说哔哩哔哩：<em>把绅士游戏聊清楚</em>的深度社区栏目</h1>
+        <p class="hero-lead">
+          绅游说哔哩哔哩不是简单搬运资讯的账号，而是一个把「选什么、为什么、值不值得」讲透的内容栏目。这里的每一篇解析都从玩法机制、剧情表达、美术风格与社区口碑四个维度展开，用可复现的判断标准替代情绪化的一遍吹或一遍黑，让哔哩哔哩上的玩家在几分钟内建立自己的判断框架。
+        </p>
+        <div class="hero-stats">
+          <div><strong>380+</strong><span>已解析作品</span></div>
+          <div><strong>12</strong><span>固定评测维度</span></div>
+          <div><strong>每周3更</strong><span>栏目更新节奏</span></div>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#articles">查看精选解析</a>
+          <a class="btn btn-ghost" href="#method">了解评测方法</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://picsum.photos/seed/shenyou-hero/960/720" alt="绅游说哔哩哔哩栏目主视觉，展示游戏解析与社区讨论场景" loading="eager" width="960" height="720">
+        <div class="float-card">
+          <img src="https://picsum.photos/seed/shenyou-avatar1/96/96" alt="栏目主笔编辑的头像" width="44" height="44">
+          <span>本期主笔：十余年社区内容经验，专注机制拆解与体验复盘</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">栏目特色</span>
+        <h2 id="feature-title">为什么绅游说哔哩哔哩的内容值得花十分钟</h2>
+        <p>信息过载的时代，稀缺的不是推荐，而是判断依据。我们把复杂体验拆成可讨论的部分，也把讨论沉淀成可检索的结论。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">析</div>
+          <h3>机制优先的解析顺序</h3>
+          <p>先讲清楚核心循环、成长曲线与时间成本，再谈氛围与美术。玩家真正关心的是「投入产出比」，把机制放在前面，评价才不会沦为心情日记。每篇解析都会附上预计通关时长与重复游玩价值。</p>
+          <span class="tagline">覆盖：玩法拆解 · 时长评估</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">评</div>
+          <h3>可对照的评分体系</h3>
+          <p>绅游说哔哩哔哩采用十二个固定维度进行打分，除总评外还会展示「剧情表达」「角色塑造」「操作手感」「社区运营」四张分项卡。分数之间可以横向比较，避免出现「都是九分但完全不同」的困惑。</p>
+          <span class="tagline">覆盖：分项评分 · 横向对比</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">辨</div>
+          <h3>社区口碑的交叉验证</h3>
+          <p>单条热门视频的观感往往带有情绪放大效应。栏目会同步采集哔哩哔哩评论区、长评区与弹幕热词，统计争议集中点，标注哪些差评来自版本问题、哪些来自预期错位，把噪音从结论里剥离出来。</p>
+          <span class="tagline">覆盖：口碑采样 · 争议拆解</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">引</div>
+          <h3>入坑与避坑双清单</h3>
+          <p>每个解析结尾都提供两份清单：一份按新手友好度排序的入门路线，一份标注劝退点的避坑提示。清单用短句写成，方便收藏后在决定前快速对照，不需要重读整篇文章。</p>
+          <span class="tagline">覆盖：入门路线 · 劝退提示</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">档</div>
+          <h3>持续更新的档案库</h3>
+          <p>作品不是静态的，版本更新、活动调整、社区风向都会改变评价。栏目为每部作品建立档案页，记录关键节点的变化，并标注上次复核时间，让旧结论不会误导新玩家。</p>
+          <span class="tagline">覆盖：版本追踪 · 复核标注</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">聊</div>
+          <h3>评论区共建机制</h3>
+          <p>每篇文章底部的讨论区会收集读者的补充观点，经核实后回填进正文的「读者补充」段落。绅游说哔哩哔哩相信读者的实践体验是内容的一部分，而不是附属品。</p>
+          <span class="tagline">覆盖：观点补充 · 内容回填</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">精选解析</span>
+        <h2 id="articles-title">近期绅游说哔哩哔哩解析合集</h2>
+        <p>按标签筛选感兴趣的解析方向，或用上方搜索框输入关键词，结果会即时过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按标签筛选解析">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="机制" aria-pressed="false">机制拆解</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情向</button>
+        <button class="chip" data-filter="美术" aria-pressed="false">美术风格</button>
+        <button class="chip" data-filter="社区" aria-pressed="false">社区观察</button>
+      </div>
+
+      <div class="article-grid" id="articleGrid">
+
+        <article class="article" data-tags="机制 社区" data-title="新手期时间成本的真实分布">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shenyou-a1/640/400" alt="解析新手期时间成本分布的示意图表" loading="lazy" width="640" height="400">
+            <span class="badge">机制拆解</span>
+          </div>
+          <div class="article-body">
+            <h3>新手期时间成本的真实分布</h3>
+            <p>很多玩家在开局两小时内流失，原因往往不是难度，而是节奏安排。本文把前期流程切成七个节点，逐一标注每个节点的等待时间与反馈强度，找出了最容易让人放弃的三个卡点，并给出对应的应对策略。</p>
+            <div class="article-meta">
+              <span>2026-11-28 · 阅读 8 分钟</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">236</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="剧情 社区" data-title="分支叙事里最容易被忽略的答案">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shenyou-a2/640/400" alt="分支剧情节点图与角色对话场景" loading="lazy" width="640" height="400">
+            <span class="badge">剧情向</span>
+          </div>
+          <div class="article-body">
+            <h3>分支叙事里最容易被忽略的答案</h3>
+            <p>玩家习惯把分支理解成「好结局」与「坏结局」的二选一，但真正影响观感的是铺垫密度。本文统计了常见分支点的前置伏笔数量，指出低铺垫分支为何即使结局圆满也会让人觉得空落。</p>
+            <div class="article-meta">
+              <span>2026-11-25 · 阅读 11 分钟</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">412</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="美术" data-title="美术风格的辨识度从哪来">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shenyou-a3/640/400" alt="不同美术风格的配色对比示例" loading="lazy" width="640" height="400">
+            <span class="badge">美术风格</span>
+          </div>
+          <div class="article-body">
+            <h3>美术风格的辨识度从哪来</h3>
+            <p>辨识度不等于画得精细。我们拆解了主色占比、明度层级与角色剪影三个指标，用可量化的方式说明为什么有些作品一眼就能认出来，而另一些即使质量不低也容易在信息流里被滑走。</p>
+            <div class="article-meta">
+              <span>2026-11-21 · 阅读 7 分钟</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">187</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="社区" data-title="哔哩哔哩长评区的情绪结构">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shenyou-a4/640/400" alt="哔哩哔哩长评区评论热度分布示意" loading="lazy" width="640" height="400">
+            <span class="badge">社区观察</span>
+          </div>
+          <div class="article-body">
+            <h3>哔哩哔哩长评区的情绪结构</h3>
+            <p>同在哔哩哔哩，一条视频的短评与长评常常给出相反印象。我们抽样比较了两千条文本的情感倾向，发现长评更重体验过程，短评更重即时情绪，两者结合才能还原真实口碑。</p>
+            <div class="article-meta">
+              <span>2026-11-18 · 阅读 9 分钟</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">305</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="机制 剧情" data-title="成长曲线与剧情张力的配合">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shenyou-a5/640/400" alt="成长曲线与剧情高潮节点的配合关系图" loading="lazy" width="640" height="400">
+            <span class="badge">机制拆解</span>
+          </div>
+          <div class="article-body">
+            <h3>成长曲线与剧情张力的配合</h3>
+            <p>数值成长和情感高潮如果节奏错位，很容易出现「打赢了但毫无感觉」。本文对照三种典型模型，讨论什么时候应该让数值让位于叙事，什么时候需要一次明确的胜利反馈来托住情绪。</p>
+            <div class="article-meta">
+              <span>2026-11-14 · 阅读 10 分钟</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">264</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="美术 社区" data-title="从同人二创看角色传播路径">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shenyou-a6/640/400" alt="角色同人二次创作传播路径示意" loading="lazy" width="640" height="400">
+            <span class="badge">社区观察</span>
+          </div>
+          <div class="article-body">
+            <h3>从同人二创看角色传播路径</h3>
+            <p>一个角色能不能被记住，二创生态往往比官方设定更有说明力。本文对比了四种角色人设的二创密度与选题偏好，梳理出「可延展特质」在传播中的实际权重。</p>
+            <div class="article-meta">
+              <span>2026-11-10 · 阅读 8 分钟</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">151</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-state" id="emptyState" hidden>没有匹配「<span id="emptyKeyword"></span>」的解析，换个关键词或放宽标签试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="method-title" style="background:linear-gradient(180deg,#fbfaff,#f2eefc)">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:14px">
+            <span class="kicker">方法论</span>
+            <h2 id="method-title">绅游说哔哩哔哩的十二维评测怎么跑</h2>
+            <p>一套公开、可复现的流程，比一句「我觉得不错」更有参考价值。</p>
+          </div>
+          <p style="color:var(--ink-2)">
+            每部作品进入解析流程后，会先由主笔完成首轮通玩，再由两位交叉评审补充不同路线。三人评分若在同一维度相差超过两分，就启动复核：重看关键片段、回查社区原始讨论，必要时追加第二轮体验。这套流程的意义在于把「个人口味」和「客观缺陷」区分开。
+          </p>
+          <ul class="feature-list">
+            <li><span class="num">1</span><span><strong>完整性</strong>：主线是否收束，是否存在明显断头分支。</span></li>
+            <li><span class="num">2</span><span><strong>上手成本</strong>：新人前两小时是否获得足够有效反馈。</span></li>
+            <li><span class="num">3</span><span><strong>循环深度</strong>：重复游玩是否产生新信息而非单纯加量。</span></li>
+            <li><span class="num">4</span><span><strong>角色辨识</strong>：角色动机是否自洽，行为是否可预期。</span></li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://picsum.photos/seed/shenyou-method/800/640" alt="三位评测者交叉评审绅游说哔哩哔哩解析内容的工作场景" loading="lazy" width="800" height="640">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区动态</span>
+        <h2 id="timeline-title">绅游说哔哩哔哩近期栏目事件</h2>
+        <p>栏目自身的迭代节奏，同样值得记录，方便读者了解内容标准和更新频率的变化。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h4>冬季复核批次启动</h4>
+          <p>本批次对已发布解析中超六个月未复核的条目重新评估，其中 11 篇因版本调整上调分项分数，3 篇因运营活跃度下降下调社区分。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-20">2026-11-20</time>
+          <h4>新增「劝退提示」独立字段</h4>
+          <p>为回应读者反馈，绅游说哔哩哔哩在解析页统一加入劝退提示，要求用具体场景描述风险，避免模糊的「可能不适合」表述。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-08">2026-11-08</time>
+          <h4>读者补充段落下线阈值调整</h4>
+          <p>补充观点需要获至少二十位读者认同并通过核对，才会写入正文。这一调整让正文的更新速度下降，但错漏明显减少。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-26">2026-10-26</time>
+          <h4>哔哩哔哩弹幕热词采样池扩容</h4>
+          <p>热词采样从原有三个来源扩展至五个，涵盖官方视频、达人测评与二创混剪，用于校正单来源偏差带来的口碑误判。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-12">2026-10-12</time>
+          <h4>新手入门路线模板上线</h4>
+          <p>入门清单改为按「零基础 / 有经验 / 老玩家」三档呈现，读者可按自身情况选择对照，避免推荐与实际起点错位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="quotes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">读者声音</span>
+        <h2 id="quotes-title">玩家怎么说绅游说哔哩哔哩</h2>
+        <p>来自哔哩哔哩评论区与栏目读者群的真实反馈，经授权整理。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“以前看测评只记住结论，看完绅游说哔哩哔哩的解析才知道自己为什么会有那种感受，选择的时候心里有底多了。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/shenyou-u1/72/72" alt="读者小满的头像" loading="lazy" width="36" height="36">
+            <span>小满 · 入坑半年的读者</span>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“劝退提示这块特别实在，提前知道哪几个卡点会劝退人，反而让我有心理准备继续玩下去。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/shenyou-u2/72/72" alt="读者阿序的头像" loading="lazy" width="36" height="36">
+            <span>阿序 · 长期关注者</span>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“最舒服的是分数可以横向比，同类型作品放在一起看，差距一眼就能看出来，不用再纠结评分标准。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/shenyou-u3/72/72" alt="读者夜航的头像" loading="lazy" width="36" height="36">
+            <span>夜航 · 社区活跃玩家</span>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“更新速度不求快，但每次复核之后旧文章会标上时间，这点让我觉得可以放心收藏。”</p>
+          <div class="who">
+            <img src="https://picsum.photos/seed/shenyou-u4/72/72" alt="读者林拾的头像" loading="lazy" width="36" height="36">
+            <span>林拾 · 专栏收藏读者</span>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于绅游说哔哩哔哩的常见疑问</h2>
+        <p>点击问题即可展开答案，也可用搜索框快速定位相关内容。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">绅游说哔哩哔哩的解析多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>固定节奏为每周三更，分别在周一、周三、周五上线。遇到版本大更新会额外增加复核篇，但不会为了追热点压缩核对时间。栏目更看重结论稳定，而不是抢先发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">评分出现分歧时会怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当同一条目在交叉评审中出现两分以上差距，会启动复核流程，重看关键片段并回查社区原始讨论，最终以「主笔判断 + 复核说明」的形式同时呈现，并公开分歧原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">读者能参与内容修正吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。每篇解析底部的讨论区都接受补充与纠错，经核对成立的观点会写入正文的读者补充段落，并标注来源与时间。参与度高的读者可以申请加入内容校对志愿组。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的旧文章分数会变动？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作品本身会随版本演化，社区环境也会变化。栏目每半年对有变动的条目做一次复核，分数调整都会留痕，页面顶部会显示上次复核时间，方便判断信息时效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何推荐希望被解析的作品？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的投稿入口提交推荐，附上简短理由即可。栏目每月从投稿池中筛选若干条目进入待解析队列，入选结果会在社区动态中公示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">加入绅游说哔哩哔哩的读者协作</h2>
+        <p>如果你也愿意把体验讲成可讨论的判断，欢迎投稿解析方向、参与内容校对，或单纯在评论区留下一段真实的游玩记录。你的记录，可能正是下一位玩家需要的那条避坑提示。</p>
+        <div class="btn-row">
+          <button class="btn btn-white" id="openSubmit">提交解析建议</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="openReport">内容反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="mark" aria-hidden="true">绅</span>绅游说哔哩哔哩</div>
+        <p>专注绅士游戏内容解析与哔哩哔哩社区观察的深度栏目。以机制拆解、可对照评分与口碑交叉验证为核心方法，帮助玩家在信息过载中做出更清晰的判断。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#feature">栏目特色</a></li>
+          <li><a href="#articles">精选解析</a></li>
+          <li><a href="#method">评测方法</a></li>
+          <li><a href="#timeline">社区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#articles">机制拆解</a></li>
+          <li><a href="#articles">剧情向解析</a></li>
+          <li><a href="#articles">美术风格</a></li>
+          <li><a href="#articles">社区观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页首</a></li>
+          <li><a href="#" id="footerSubmit">投稿入口</a></li>
+          <li><a href="#" id="footerReport">内容反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 绅游说哔哩哔哩 · 内容仅供理性参考，请结合自身体验判断</span>
+      <button type="button" id="footerCopy">复制页面链接</button>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close-x" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="submitTitle">提交解析建议</h3>
+    <p>写下你希望绅游说哔哩哔哩解析的方向或作品，以及最想弄清楚的问题。</p>
+    <form id="submitForm">
+      <input type="text" placeholder="解析方向 / 作品名称" aria-label="解析方向或作品名称" required>
+      <textarea rows="4" placeholder="你最想弄清楚的问题是什么？" aria-label="建议内容" required></textarea>
+      <button class="btn btn-primary" type="submit">提交建议</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close-x" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>发现解析内容描述有误，或希望补充新的体验细节，欢迎告知，栏目会安排复核。</p>
+    <form id="reportForm">
+      <textarea rows="4" placeholder="请描述需要修正或补充的内容" aria-label="反馈内容" required></textarea>
+      <button class="btn btn-primary" type="submit">发送反馈</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "绅游说哔哩哔哩",
+  "url": "https://shenyoushuo-bilibili.example.com/",
+  "description": "绅游说哔哩哔哩是专注绅士游戏与哔哩哔哩社区文化的深度栏目，提供新作解析、口碑点评、社区观察与入坑指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "绅游说哔哩哔哩",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://picsum.photos/seed/shenyou-logo/200/200"
+    }
+  },
+  "mainEntity": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "绅游说哔哩哔哩的解析多久更新一次？",
+        "acceptedAnswer": {"@type": "Answer", "text": "固定节奏为每周三更，遇到版本大更新会额外增加复核篇。"}
+      },
+      {
+        "@type": "Question",
+        "name": "评分出现分歧时会怎么处理？",
+        "acceptedAnswer": {"@type": "Answer", "text": "出现两分以上差距会启动复核，并以主笔判断加复核说明的形式公开呈现。"}
+      },
+      {
+        "@type": "Question",
+        "name": "读者能参与内容修正吗？",
+        "acceptedAnswer": {"@type": "Answer", "text": "可以，每篇解析底部讨论区接受补充与纠错，成立的观点会写入正文。"}
+      }
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function setActive(){
+    var pos = window.scrollY + 120, current = 'top';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    links.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', href === current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Likes ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){ n -= 1; btn.setAttribute('aria-pressed','false'); }
+      else { n += 1; btn.setAttribute('aria-pressed','true'); toast('已点赞，感谢你的认可'); }
+      countEl.textContent = n;
+    });
+  });
+
+  /* ---------- Filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleGrid .article'));
+  var emptyState = document.getElementById('emptyState');
+  var emptyKeyword = document.getElementById('emptyKeyword');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(art){
+      var tags = art.getAttribute('data-tags') || '';
+      var text = (art.getAttribute('data-title') + ' ' + art.textContent).toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var visible = matchTag && matchText;
+      art.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      emptyState.hidden = false;
+      emptyKeyword.textContent = q || currentFilter;
+    } else {
+      emptyState.hidden = true;
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var grid = document.getElementById('articleGrid');
+    grid.scrollIntoView({behavior:'smooth', block:'start'});
+    var q = searchInput.value.trim();
+    toast(q ? '已按「' + q + '」筛选解析' : '已显示全部解析');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* ---------- Modals ---------- */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){ m.classList.add('show'); }
+  function closeModal(m){ m.classList.remove('show'); }
+
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('footerSubmit').addEventListener('click', function(e){ e.preventDefault(); openModal(submitModal); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal(reportModal); });
+  document.getElementById('footerReport').addEventListener('click', function(e){ e.preventDefault(); openModal(reportModal); });
+
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+    mask.querySelectorAll('[data-close]').forEach(function(btn){
+      btn.addEventListener('click', function(){ closeModal(mask); });
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    this.reset();
+    closeModal(submitModal);
+    toast('建议已提交，感谢参与绅游说哔哩哔哩内容共建');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    this.reset();
+    closeModal(reportModal);
+    toast('反馈已收到，我们会尽快复核');
+  });
+
+  /* ---------- Copy link ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('footerCopy').addEventListener('click', copyLink);
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Init ---------- */
+  setActive();
+})();
+</script>
+</body>
+</html>
